@@ -1,0 +1,105 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+.Container {
+  background-image: url(./assets/123.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(150, 190, 190);
+}
+
+h3 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 30px;
+}
+
+.new-login-form {
+  width: 22rem;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(235, 197, 172) ;
+  height: 25rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: -3px 2px 4px 4px rgb(148, 148, 148);
+}
+label{
+ font-size: 18px;
+ letter-spacing: 1px;
+ font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  outline: none;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border-color: aliceblue ;
+  box-shadow: 1px 1px 2px 2px rgb(185, 154, 113);
+  font-size: 14px;
+ 
+  letter-spacing: 1px;
+}
+
+
+.submit {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+
+}
+
+button {
+  padding: 0.5rem;
+  margin-top: 1rem;
+  width: 30%;
+  border-radius: 10px;
+  outline: none;
+  background-color: rgb(219, 173, 75);
+  border-color: rgb(187, 153, 43);
+  box-shadow: 0 2px 2px;
+
+}
+
+button:hover {
+  background-color: rgb(189, 131, 66);
+  color: rgb(0, 0, 0);
+  transition: all 0.5s;
+}
+
+.link {
+  font-family: sans-serif;
+  color: rgb(22, 26, 236);
+  letter-spacing: 1px;
+  font-size: 12px;
+ text-decoration: none ;
+
+}
+
+.link:hover {
+  color: rgb(0, 0, 0);
+  padding: 6px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  background-color: rgb(207, 159, 69);
+  transition: all 1s;
+  box-shadow: 0.5px 2px 2px 1px rgb(50, 59, 59);
+
+}
+p{
+  color: red;
+}
